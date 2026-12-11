@@ -1,10 +1,18 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>SMA Rizwi Textile Institute</title>
 
     <style>
+
+        /* Body */
+
         body {
             font-family: Verdana, Geneva, Tahoma, sans-serif;
             margin: 0;
@@ -12,22 +20,27 @@
             text-align: center;
         }
 
+        /* Header */
+
         header {
-            background-color: white;
+            background-color: rgb(203, 120, 241);
             padding: 15px;
         }
 
         header img {
             width: 80px;
             height: 80px;
+            object-fit: contain;
         }
 
         h1 {
             color: black;
         }
 
+        /* Navigation */
+
         nav {
-            background-color: black;
+            background-color: rgb(243, 4, 4);
             padding: 15px;
         }
 
@@ -35,19 +48,29 @@
             color: white;
             text-decoration: none;
             margin: 15px;
+            font-weight: bold;
         }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        /* Sections */
 
         section {
             padding: 20px;
         }
 
+        /* Products */
+
         .product {
             display: inline-block;
-            background-color: white;
+            background-color: rgb(240, 103, 103);
             width: 28%;
             margin: 1%;
             padding: 10px;
             vertical-align: top;
+            box-sizing: border-box;
         }
 
         .product img {
@@ -56,24 +79,31 @@
             object-fit: cover;
         }
 
+        /* Buttons */
+
         button {
-            background-color: darkblue;
+            background-color: rgb(248, 113, 2);
             color: white;
             padding: 10px 20px;
             border: none;
             cursor: pointer;
         }
 
+        button:hover {
+            background-color: darkblue;
+        }
+
         /* Contact Form */
 
         .contact-form {
-            background-color: white;
+            background-color: rgb(240, 116, 116);
             width: 350px;
             max-width: 90%;
             margin: 20px auto;
             padding: 25px;
             border-radius: 8px;
             text-align: left;
+            box-sizing: border-box;
         }
 
         .contact-form label {
@@ -95,13 +125,64 @@
             margin-top: 20px;
         }
 
+        /* Footer */
+
         footer {
             background-color: darkblue;
             color: white;
             padding: 20px;
         }
 
+        /* Mobile Friendly CSS */
+
+        @media screen and (max-width: 600px) {
+
+            header img {
+                width: 65px;
+                height: 65px;
+            }
+
+            header h1 {
+                font-size: 22px;
+            }
+
+            nav {
+                padding: 12px 5px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+                font-size: 13px;
+            }
+
+            section {
+                padding: 12px;
+            }
+
+            .product {
+                width: 95%;
+                margin: 10px auto;
+                display: block;
+            }
+
+            .product img {
+                height: 180px;
+            }
+
+            .contact-form {
+                width: 100%;
+                max-width: 100%;
+            }
+
+            h1 {
+                font-size: 23px;
+            }
+
+        }
+
     </style>
+
 </head>
 
 <body>
@@ -109,29 +190,40 @@
     <!-- Header -->
 
     <header>
-        <img src="sma,logo.jpg">
+
+        <img src="sma,logo.jpg" alt="SMA Rizwi Logo">
+
         <h1>SMA Rizwi Textile Institute</h1>
+
         <p>Welcome To Our Institute</p>
+
     </header>
 
     <!-- Navigation -->
 
     <nav>
+
         <a href="#home">Home</a>
+
         <a href="#about">About</a>
+
         <a href="#courses">Courses</a>
+
         <a href="#contact">Contact</a>
+
     </nav>
 
     <!-- Home Section -->
 
     <section id="home">
+
         <h1>Welcome To SMA Rizwi Textile Institute</h1>
 
         <p>
             We provide basic knowledge about
             textile, fabrics and textile technology.
         </p>
+
     </section>
 
     <!-- About Section -->
@@ -151,21 +243,33 @@
         <h2>Our Institute Gallery</h2>
 
         <div class="product">
-            <img src="d,sma.jpg">
+
+            <img src="d,sma.jpg" alt="Textile Factory">
+
             <h3>Textile Factory</h3>
+
             <p>Learn about textile machines.</p>
+
         </div>
 
         <div class="product">
-            <img src="b,sma.jpg">
+
+            <img src="b,sma.jpg" alt="Our Students">
+
             <h3>Our Students</h3>
+
             <p>Our textile institute students.</p>
+
         </div>
 
         <div class="product">
-            <img src="a,sma.jpg">
+
+            <img src="a,sma.jpg" alt="Our Institute">
+
             <h3>Our Institute</h3>
+
             <p>Visit SMA Rizwi Institute.</p>
+
         </div>
 
     </section>
@@ -177,26 +281,38 @@
         <h2>Our Courses</h2>
 
         <div class="product">
+
             <h3>Textile Design</h3>
+
             <p>Learn about textile designs.</p>
+
             <button>Learn More</button>
+
         </div>
 
         <div class="product">
+
             <h3>Fabric Making</h3>
+
             <p>Learn about fabric making.</p>
+
             <button>Learn More</button>
+
         </div>
 
         <div class="product">
+
             <h3>Textile Printing</h3>
+
             <p>Learn about fabric printing.</p>
+
             <button>Learn More</button>
+
         </div>
 
     </section>
 
-    <!-- Contact Form -->
+    <!-- Contact Section -->
 
     <section id="contact">
 
@@ -204,23 +320,36 @@
 
         <p>Please fill out the form below.</p>
 
-        <form class="contact-form" onsubmit="alert('Your form has been submitted!'); return false;">
+        <form class="contact-form"
+        onsubmit="alert('Your form has been submitted!'); return false;">
 
             <label>Name:</label>
-            <input type="text" placeholder="Enter Your Name" required>
+
+            <input type="text"
+            placeholder="Enter Your Name" required>
 
             <label>Email:</label>
-            <input type="email" placeholder="Enter Your Email" required>
+
+            <input type="email"
+            placeholder="Enter Your Email" required>
 
             <label>Contact Number:</label>
-            <input type="tel" placeholder="Enter Your Number" required>
+
+            <input type="tel"
+            placeholder="Enter Your Number" required>
 
             <label>Gender:</label>
+
             <select required>
+
                 <option value="">Select Gender</option>
+
                 <option>Male</option>
+
                 <option>Female</option>
+
                 <option>Other</option>
+
             </select>
 
             <button type="submit">Submit</button>
@@ -242,5 +371,5 @@
     </footer>
 
 </body>
+
 </html>
-```
